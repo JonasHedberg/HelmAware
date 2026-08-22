@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4fbfc">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#04142d">
-  <meta name="description" content="Support, inställningar och vanliga frågor för Helm Aware 1.3.">
+  <meta name="description" content="Support, inställningar och vanliga frågor för Helm Aware 1.0.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Support – Helm Aware">
-  <meta property="og:description" content="Hjälp med GPS, reseläge, kurs, historik, hastighetslarm och Live Activity.">
+  <meta property="og:description" content="Hjälp med GPS, resa, kurs, historik, Live Activity, hastighetslarm, kurslarm, ankarlarm och Man över bord.">
   <meta property="og:image" content="../assets/app-icon-1024.png">
   <meta property="og:image:alt" content="Helm Aware-appikonen">
   <title>Support – Helm Aware</title>
@@ -22,98 +22,40 @@
 </head>
 <body>
 <a class="skip-link" href="#content">Hoppa till innehållet</a>
-<header class="site-header">
-  <nav class="nav" aria-label="Huvudnavigering">
-    <a class="brand" href="index.html">
-      <picture class="brand-icon">
-        <source srcset="../assets/favicon-dark-64.png" media="(prefers-color-scheme: dark)">
-        <img src="../assets/favicon-64.png" alt="">
-      </picture>
-      <span>Helm Aware</span>
-    </a>
-    <div class="nav-links">
-      <a href="index.html">Start</a>
-      <a href="privacy.html">Integritet</a>
-      <a href="support.html" aria-current="page">Support</a>
-      <a class="lang" href="../en/support.html" hreflang="en">English</a>
-    </div>
-  </nav>
-</header>
+<header class="site-header"><nav class="nav" aria-label="Huvudnavigering"><a class="brand" href="index.html"><picture class="brand-icon"><source srcset="../assets/favicon-dark-64.png" media="(prefers-color-scheme: dark)"><img src="../assets/favicon-64.png" alt=""></picture><span>Helm Aware</span></a><div class="nav-links"><a href="index.html">Start</a><a href="privacy.html">Integritet</a><a href="support.html" aria-current="page">Support</a><a class="lang" href="../en/support.html" hreflang="en">English</a></div></nav></header>
 <main id="content">
-  <header class="page-head">
-    <p class="eyebrow">Helm Aware 1.3</p>
-    <h1>Support</h1>
-    <p>Hjälp med GPS, reseläge, kurs, historik, cockpitläge, hastighetslarm och Live Activity.</p>
-  </header>
-
-  <section class="card contact-card">
-    <div>
-      <h2>Kontakta supporten</h2>
-      <p>Beskriv problemet och ange gärna iPhone-modell, iOS-version, appversion och vilka inställningar som var aktiverade.</p>
-      <p class="contact-address"><a href="https://github.com/JonasHedberg/HelmAware/issues/new">GitHub Issues</a></p>
-    </div>
-    <a class="button primary" href="https://github.com/JonasHedberg/HelmAware/issues/new">Skapa supportärende</a>
-  </section>
-
+  <header class="page-head"><p class="eyebrow">Helm Aware 1.0</p><h1>Support</h1><p>Hjälp med GPS, resa, kurs, historik, cockpitläge, Live Activity, larm och Man över bord.</p></header>
+  <section class="card contact-card"><div><h2>Kontakta supporten</h2><p>Beskriv problemet och ange gärna iPhone-modell, iOS-version, appversion och vilka inställningar eller säkerhetsfunktioner som var aktiverade.</p><p class="contact-address"><a href="https://github.com/JonasHedberg/HelmAware/issues/new">GitHub Issues</a></p></div><a class="button primary" href="https://github.com/JonasHedberg/HelmAware/issues/new">Öppna supportärende</a></section>
   <section class="faq" aria-label="Vanliga frågor" style="margin-top:30px">
     <h2>Vanliga frågor</h2>
-
-    <details><summary>Varför visar appen 0,0?</summary><div>Appen behöver platsbehörighet och en aktuell GPS-mätning. Gå utomhus med fri sikt mot himlen, vänta en kort stund och kontrollera GPS-statusen högst upp till höger. Hastigheten visas som noll eller streck om mätningen är ogiltig eller för gammal.</div></details>
-
+    <details><summary>Varför visar appen 0,0 eller ett streck?</summary><div>Appen behöver platsbehörighet och en aktuell GPS-mätning. Gå utomhus med fri sikt mot himlen, vänta en kort stund och kontrollera GPS-statusen. Ogiltiga eller för gamla mätningar används inte som aktuell fart.</div></details>
     <details><summary>Varför visas svag eller otillgänglig GPS?</summary><div>Byggnader, tak, berg, tät vegetation och inomhusmiljöer kan försämra mottagningen. Kontrollera att Platstjänster och Exakt plats är aktiverade för Helm Aware.</div></details>
-
     <details><summary>Hur aktiverar jag Exakt plats?</summary><div>Öppna <em>Inställningar → Integritet och säkerhet → Platstjänster → Helm Aware</em> och aktivera <em>Exakt plats</em>.</div></details>
-
     <details><summary>Vilka enheter stöds?</summary><div>Helm Aware stöder knop, kilometer per timme (km/h), meter per sekund (m/s) och miles per hour (mph).</div></details>
-
-    <details><summary>Hur anpassar jag huvudsidan?</summary><div>Öppna appens Inställningar. Där kan du välja om kurs, den historiska grafen och enhetspanelen ska visas på huvudsidan. Inställningarna sparas på enheten.</div></details>
-
-    <details><summary>Var hittar jag grafen när den är dold på huvudsidan?</summary><div>När <em>Visa historisk graf på huvudsidan</em> är avstängt visas en grafknapp bland knapparna längst upp. Tryck på den för att öppna den separata historiksidan. Knappen visas inte när grafen redan finns på huvudsidan.</div></details>
-
-    <details><summary>Hur fungerar 60-minutersgrafen?</summary><div>Grafen visar hastighetsmätningar från de senaste 60 minuterna och en linje för medelhastigheten. Samma grafkomponent används på huvudsidan och den separata historiksidan. Historiken sparas lokalt på enheten så att den kan återställas efter en omstart, begränsas löpande till de senaste 60 minuterna och kan rensas efter bekräftelse.</div></details>
-
-    <details><summary>Hur startar jag en resa?</summary><div>Vänta tills appen har en aktuell och användbar GPS-mätning och tryck sedan på <em>Starta resa</em>. Under resan visas aktiv tid och beräknad distans. Tryck på <em>Stoppa resa</em> när resan är klar. En pågående resa kan återställas lokalt om appen startas om.</div></details>
-
-    <details><summary>Varför kan en resa inte startas?</summary><div>Reseläget kräver en aktuell GPS-position med tillräcklig noggrannhet. Flytta dig utomhus, vänta på bättre GPS-status och försök igen.</div></details>
-
-    <details><summary>Hur fungerar kurs över grund?</summary><div>Kurs över grund, COG, baseras på iOS-platsmätningen och visar den riktning enheten faktiskt förflyttar sig. Kursen kan döljas under Inställningar och kan saknas när du står stilla, rör dig mycket långsamt eller när mätningen är osäker.</div></details>
-
+    <details><summary>Hur anpassar jag huvudsidan?</summary><div>Öppna appens Inställningar. Där kan du välja om kurs, den historiska grafen och enhetspanelen ska visas på huvudsidan. När grafen är dold kan den öppnas via grafknappen längst upp.</div></details>
+    <details><summary>Hur fungerar 60-minutersgrafen?</summary><div>Grafen visar hastighetsmätningar från de senaste 60 minuterna och en linje för medelhastigheten. Historiken lagras lokalt, begränsas löpande till den senaste timmen och kan rensas efter bekräftelse.</div></details>
+    <details><summary>Hur startar jag en resa?</summary><div>Vänta tills appen har en aktuell och användbar GPS-mätning och tryck på <em>Starta resa</em>. Under resan visas aktiv tid och beräknad distans. En pågående resa kan återställas lokalt om appen startas om.</div></details>
+    <details><summary>Hur fungerar kurs över grund?</summary><div>Kurs över grund, COG, visar riktningen enheten faktiskt förflyttar sig. Den kan saknas när du står stilla, rör dig mycket långsamt eller när GPS-mätningen är osäker.</div></details>
     <details><summary>Vad betyder Direkt, Balanserad och Stabil?</summary><div>Det är tre nivåer av GPS-utjämning. <em>Direkt</em> reagerar snabbast, <em>Balanserad</em> minskar en del variation och <em>Stabil</em> ger lugnare siffror med något långsammare respons.</div></details>
-
-    <details><summary>Hur fungerar hastighetslarmet?</summary><div>Aktivera larmet och välj en gräns under Inställningar. När hastigheten passerar gränsen uppåt kan appen ge ljud och haptisk återkoppling medan appen är aktiv. Larmet använder en liten återställningsmarginal för att undvika upprepade larm när hastigheten ligger precis runt gränsen.</div></details>
-
-    <details><summary>Har appen kursvarning, ankarvarning eller man-överbord-larm?</summary><div>Nej. Version 1.3 har ett valbart hastighetslarm. Kurs visas som kurs över grund, men appen innehåller inte kursvarning, ankarvakt eller man-överbord-funktion.</div></details>
-
-    <details><summary>Hur öppnar jag cockpitläget?</summary><div>Använd cockpitknappen i appen för en ren fullskärmsvisning. Läget fungerar i stående och liggande orientering och kan visas med dag-, natt- eller högkontrasttema.</div></details>
-
-    <details><summary>Hur aktiverar jag Live Activity?</summary><div>Öppna Inställningar i Helm Aware och aktivera <em>Live Activity</em>. Funktionen visar endast aktuell hastighet och vald enhet på låsskärmen och, på kompatibla iPhone-modeller, Dynamic Island.</div></details>
-
-    <details><summary>Varför uppdateras inte Live Activity?</summary><div>Kontrollera att Live Activities är tillåtna för appen, att Helm Aware har platsbehörighet och att GPS-mottagningen är användbar. Om appen tvångsavslutas kan uppdateringen stanna tills appen öppnas igen. Live Activity kan också avslutas från appens Inställningar eller av iOS.</div></details>
-
-    <details><summary>Mäter appen i bakgrunden?</summary><div>Normalt är mätningen avsedd för användning när appen är aktiv. När Live Activity är aktiverad kan Helm Aware fortsätta ta emot platsuppdateringar i bakgrunden för att hålla den aktuella hastigheten uppdaterad på låsskärmen och Dynamic Island. Om en resa pågår fortsätter även aktiv tid och godkänd distans att uppdateras. Bakgrundsuppdateringen avslutas när Live Activity stängs av eller avslutas.</div></details>
-
-    <details><summary>Hur nollställer jag högsta eller genomsnittlig hastighet?</summary><div>Tryck på <em>Nollställ</em> vid respektive värde och bekräfta sedan åtgärden. Bekräftelsen förhindrar oavsiktlig nollställning.</div></details>
-
-    <details><summary>Fungerar appen på iPad?</summary><div>Nej. Den nuvarande versionen av Helm Aware stöder endast iPhone.</div></details>
-
-    <details><summary>Visar appen antal satelliter?</summary><div>Nej. iOS ger inte appar tillgång till ett offentligt satellitantal. GPS-statusen baseras i stället på mätningens noggrannhet och aktualitet.</div></details>
+    <details><summary>Hur fungerar hastighetslarmet?</summary><div>Aktivera larmet och välj en gräns under Inställningar. När hastigheten passerar gränsen uppåt kan appen ge ljud och haptisk återkoppling medan appen är aktiv. Larmet återställs först när hastigheten har sjunkit under en marginal, vilket minskar upprepade larm nära gränsen.</div></details>
+    <details><summary>Hur fungerar kurslarmet?</summary><div>Under Inställningar väljer du en målkurs och tillåten avvikelse. Du kan använda den aktuella GPS-kursen som mål. När kurs över grund går utanför toleransen kan appen spela ljud och vibrera medan appen är aktiv.</div></details>
+    <details><summary>Hur fungerar ankarlarmet?</summary><div>Välj <em>Ankra här</em> för att spara den aktuella GPS-positionen och ställ in en radie. Säkerhetsstatusen visar avståndet från ankaret. Om positionen passerar radien kan appen spela ljud och vibrera medan appen är aktiv. Rensa ankaret när bevakningen inte längre behövs.</div></details>
+    <details><summary>Hur fungerar Man över bord?</summary><div>Använd Man över bord-knappen för att markera aktuell GPS-position. Om en färsk position saknas väntar appen på nästa användbara GPS-position. Den separata vägledningen visar markerad position, avstånd, bäring tillbaka, aktuell kurs och vilken bäring du ska styra mot. Välj <em>Räddad</em> eller rensa markören när händelsen är avslutad.</div></details>
+    <details><summary>Vad visar säkerhetspanelen?</summary><div>Huvudskärmens säkerhetspanel visar status för kurslarm, ankarlarm och Man över bord, inklusive målkurs/tolerans, avstånd till ankaret eller avstånd till Man över bord-markören när sådan information finns.</div></details>
+    <details><summary>Fungerar larmen i bakgrunden?</summary><div>Nej för själva ljud- och haptiklarmet. Hastighetslarm, kurslarm och ankarlarm är avsedda att varna medan appen är aktiv. Live Activity kan hålla GPS-farten uppdaterad i bakgrunden, men ska inte ses som ett bakgrundslarm.</div></details>
+    <details><summary>Hur öppnar jag cockpitläget?</summary><div>Använd cockpitknappen i appen för en ren helskärmsvisning. Läget fungerar i stående och liggande orientering och kan visas med Dag, Natt eller Hög kontrast.</div></details>
+    <details><summary>Hur aktiverar jag Live Activity?</summary><div>Öppna Inställningar i Helm Aware och aktivera <em>Liveaktivitet</em>. Funktionen visar endast aktuell hastighet och vald enhet på låsskärmen och, på kompatibla iPhone-modeller, Dynamic Island.</div></details>
+    <details><summary>Varför uppdateras inte Live Activity?</summary><div>Kontrollera att Live Activities är tillåtna för appen, att Helm Aware har platsbehörighet och att GPS-mottagningen är användbar. Om appen tvångsavslutas kan uppdateringen stanna tills appen öppnas igen.</div></details>
+    <details><summary>Mäter appen i bakgrunden?</summary><div>När Live Activity är aktiverad kan Helm Aware fortsätta ta emot platsuppdateringar i bakgrunden för att hålla aktuell fart uppdaterad. Om en resa pågår kan även aktiv tid och godkänd distans fortsätta. Bakgrundsuppdateringen upphör när Live Activity avslutas eller inaktiveras.</div></details>
+    <details><summary>Fungerar appen på iPad?</summary><div>Nej. Helm Aware 1.0 stöder iPhone med iOS 17 eller senare.</div></details>
+    <details><summary>Visar appen antal satelliter?</summary><div>Nej. iOS exponerar inte ett offentligt satellitantal till vanliga appar. GPS-statusen baseras i stället på behörighet, noggrannhet och hur färsk mätningen är.</div></details>
   </section>
-
   <article class="prose">
-    <section class="warning"><h2>Säker användning</h2><p>Helm Aware är ett informationshjälpmedel, inte ett certifierat navigationsinstrument. Förlita dig inte på appen för nödsituationer, kollisionsundvikande eller autonom styrning av en båt. Hantera inte telefonen när det är osäkert att göra det.</p></section>
-    <section><h2>Innan du kontaktar oss</h2><ul><li>Starta om appen.</li><li>Kontrollera att Platstjänster och Exakt plats är aktiverade.</li><li>Testa utomhus med fri sikt mot himlen.</li><li>Kontrollera appens inställningar för visning, GPS-utjämning, larm och Live Activity.</li><li>Notera appversionen under informationsknappen i appen.</li><li>Skicka gärna en skärmbild, men ta bort information du inte vill dela.</li></ul></section>
-    <section><h2>Integritet</h2><p>Helm Aware skickar inte plats-, kurs-, resa- eller hastighetsdata från enheten. Läs mer i <a href="privacy.html">integritetspolicyn</a>.</p></section>
+    <section class="warning"><h2>Säker användning</h2><p>Helm Aware är ett informationshjälpmedel, inte ett certifierat navigations- eller säkerhetsinstrument. Lita inte på appen som enda hjälpmedel vid nödsituationer, kollisionsrisk eller ankarvakt. Man över bord-funktionen ersätter inte etablerade nödrutiner, nödtjänster eller godkänd säkerhetsutrustning.</p></section>
+    <section><h2>Innan du kontaktar supporten</h2><ul><li>Starta om appen.</li><li>Kontrollera Platstjänster och Exakt plats.</li><li>Testa utomhus med fri sikt mot himlen.</li><li>Kontrollera GPS-utjämning, larm, ankar-/MOB-status och Live Activity-inställningar.</li><li>Notera appversion, iOS-version och iPhone-modell.</li><li>Du kan bifoga en skärmbild, men ta bort information du inte vill dela.</li></ul></section>
+    <section><h2>Integritet</h2><p>Helm Aware skickar inte plats-, fart-, kurs-, resa-, larm-, ankar- eller Man över bord-data från din enhet. Läs mer i <a href="privacy.html">integritetspolicyn</a>.</p></section>
   </article>
 </main>
-<footer>
-  <div class="footer-inner">
-    <div>© 2026 Jonas Hedberg · Helm Aware</div>
-    <div class="footer-links">
-      <a href="privacy.html">Integritetspolicy</a>
-      <a href="support.html">Support</a>
-      <a href="https://github.com/JonasHedberg/HelmAware/issues/new">GitHub Issues</a>
-    </div>
-  </div>
-</footer>
+<footer><div class="footer-inner"><div>© 2026 Jonas Hedberg · Helm Aware</div><div class="footer-links"><a href="privacy.html">Integritetspolicy</a><a href="support.html">Support</a><a href="https://github.com/JonasHedberg/HelmAware/issues/new">GitHub Issues</a></div></div></footer>
 </body>
 </html>

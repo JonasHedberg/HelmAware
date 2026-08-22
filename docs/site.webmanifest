@@ -1,7 +1,7 @@
 {
   "name": "Helm Aware",
   "short_name": "Helm Aware",
-  "description": "Private marine GPS speed, maximum and average speed, course over ground, trip, cockpit, 60-minute history, speed alarm and Live Activity for iPhone",
+  "description": "Private marine GPS speed, course, trip, cockpit, 60-minute history, speed and course alarms, anchor alarm, Man Overboard guidance and Live Activity for iPhone",
   "lang": "en",
   "id": "./",
   "start_url": "./",

@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4fbfc">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#04142d">
-  <meta name="description" content="Helm Aware är en privat GPS-baserad marin instrumentapp med aktuell, högsta och genomsnittlig fart, kurs över grund, resa, cockpit, 60-minutershistorik, hastighetslarm och Live Activity för iPhone.">
+  <meta name="description" content="Helm Aware 1.0 är en privat GPS-baserad marin fartmätare för iPhone med resa, kurs, cockpit, historik, Live Activity, hastighetslarm, kurslarm, ankarlarm och Man över bord-vägledning.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Helm Aware – Fart, kurs och reseöversikt med GPS">
-  <meta property="og:description" content="Aktuell, högsta och genomsnittlig fart, kurs över grund, resa, cockpit, 60-minutershistorik, hastighetslarm och Live Activity på iPhone.">
+  <meta property="og:title" content="Helm Aware – GPS-fart, kurs och säkerhet till sjöss">
+  <meta property="og:description" content="GPS-fart, resa, kurs, cockpit, Live Activity, kurs- och ankarlarm samt Man över bord-vägledning – lokalt på din iPhone.">
   <meta property="og:image" content="../assets/app-icon-1024.png">
   <meta property="og:image:alt" content="Helm Aware-appikonen">
-  <title>Helm Aware – Fart, kurs och reseöversikt med GPS</title>
+  <title>Helm Aware – GPS-fart, kurs och säkerhet till sjöss</title>
   <link rel="stylesheet" href="../assets/styles.css">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-dark-32.png" media="(prefers-color-scheme: dark)">
@@ -42,10 +42,10 @@
 <main id="content">
   <section class="hero">
     <div class="hero-copy">
-      <p class="eyebrow">Marin fart- och navigationsöversikt</p>
+      <p class="eyebrow">GPS-fart och säkerhetsöversikt till sjöss</p>
       <h1>Helm Aware</h1>
-      <p class="lead">Följ aktuell, högsta och genomsnittlig fart över grund, kurs, resans distans och aktiva tid i en tydlig marin instrumentvy. Växla till cockpitläge, granska 60-minutershistoriken, välj GPS-utjämning, aktivera hastighetslarm och visa aktuell fart med Live Activity.</p>
-      <p class="meta">Version 1.3 · iPhone · iOS 17 eller senare</p>
+      <p class="lead">Se fart över grund, kurs, resans distans och tid i en tydlig marin instrumentvy. Lägg till kurslarm, ankarlarm och Man över bord-markör med vägledning tillbaka, eller växla till cockpitläge och Live Activity när du vill hålla fokus på det viktigaste.</p>
+      <p class="meta">Version 1.0 · iPhone · iOS 17 eller senare</p>
       <div class="actions">
         <a class="button primary" href="support.html">Få support</a>
         <a class="button secondary" href="privacy.html">Läs integritetspolicyn</a>
@@ -56,19 +56,36 @@
     </picture>
   </section>
 
-  <section class="grid" aria-label="Appens egenskaper">
-    <article class="card"><div class="icon-badge">⌁</div><h2>Hastighet i realtid</h2><p>GPS-baserad fart över grund med stora siffror, max- och medelfart, GPS-status samt knop, km/h, m/s och mph.</p></article>
-    <article class="card"><div class="icon-badge">↗</div><h2>Resa och kurs</h2><p>Starta och stoppa en resa, följ aktiv restid och distans samt visa kurs över grund när du behöver den.</p></article>
-    <article class="card"><div class="icon-badge">▱</div><h2>Flexibel historik</h2><p>Visa 60-minutersgrafen på huvudsidan eller öppna den på en separat sida via grafknappen i verktygsfältet.</p></article>
-    <article class="card"><div class="icon-badge">◫</div><h2>Cockpitläge</h2><p>Använd en ren fullskärmsvisning i stående eller liggande läge, med dag-, natt- eller högkontrasttema.</p></article>
-    <article class="card"><div class="icon-badge">◉</div><h2>Stabil mätning och larm</h2><p>Välj direkt, balanserad eller stabil GPS-utjämning. Hastighetslarmet kan ge ljud och haptik när appen är aktiv.</p></article>
+  <section class="grid" aria-label="Appens funktioner">
+    <article class="card"><div class="icon-badge">⌁</div><h2>Hastighet i realtid</h2><p>GPS-baserad fart över grund med stora siffror, högsta och tidsvägd medelfart, GPS-status samt knop, km/h, m/s och mph.</p></article>
+    <article class="card"><div class="icon-badge">↗</div><h2>Resa och kurs</h2><p>Starta och stoppa en resa, följ aktiv tid och GPS-baserad distans och se kurs över grund med kompassriktning.</p></article>
+    <article class="card"><div class="icon-badge">▱</div><h2>60 minuters historik</h2><p>Följ en rullande hastighetsgraf med medellinje på huvudsidan eller öppna den på en separat historiksida.</p></article>
+    <article class="card"><div class="icon-badge">◫</div><h2>Cockpitläge</h2><p>Använd en avskalad helskärmsvy i stående eller liggande läge med Dag, Natt eller Hög kontrast.</p></article>
+    <article class="card"><div class="icon-badge">◉</div><h2>Utjämning och hastighetslarm</h2><p>Välj Direkt, Balanserad eller Stabil GPS-utjämning och sätt ett valfritt hastighetslarm med lokalt ljud och haptik.</p></article>
+    <article class="card"><div class="icon-badge">⌖</div><h2>Kurslarm</h2><p>Sätt en målkurs och tillåten avvikelse. Appen kan varna med ljud och haptik när kursen går utanför toleransen medan appen är aktiv.</p></article>
+    <article class="card"><div class="icon-badge">⚓</div><h2>Ankarlarm</h2><p>Spara aktuell GPS-position som ankare och välj en radie. Appen kan varna om positionen rör sig utanför radien medan appen är aktiv.</p></article>
+    <article class="card"><div class="icon-badge">↩</div><h2>Man över bord</h2><p>Markera aktuell position och få en återvändningsvy med avstånd, bäring till markören, aktuell kurs och riktning att styra mot.</p></article>
     <article class="card"><div class="icon-badge">◌</div><h2>Live Activity</h2><p>Visa endast aktuell fart och vald enhet på låsskärmen och Dynamic Island. När funktionen är aktiv kan GPS och en pågående resa fortsätta i bakgrunden.</p></article>
   </section>
 
+  <section class="screenshot-section" aria-labelledby="screenshots-title">
+    <div class="section-heading">
+      <p class="eyebrow">Version 1.0</p>
+      <h2 id="screenshots-title">Appen i praktiken</h2>
+      <p>Huvudskärmen samlar fart, resa och säkerhetsstatus. Inställningarna styr larm och visning, och Man över bord-vyn hjälper dig tillbaka till den markerade positionen.</p>
+    </div>
+    <div class="screenshot-grid">
+      <figure class="screenshot-card"><img loading="lazy" src="../assets/screenshots/sv-01-dashboard.png" alt="Helm Awares huvudskärm med GPS-fart, resa samt aktivt kurslarm, ankarlarm och Man över bord-status"><figcaption>Fart, resa och säkerhetsstatus i samma översikt.</figcaption></figure>
+      <figure class="screenshot-card"><img loading="lazy" src="../assets/screenshots/sv-03-settings.png" alt="Helm Awares inställningar med visningsval, Live Activity och säkerhetslarm"><figcaption>Konfigurera visning, Live Activity och larm efter situationen.</figcaption></figure>
+      <figure class="screenshot-card"><img loading="lazy" src="../assets/screenshots/sv-05-man-overboard.png" alt="Helm Awares Man över bord-vy med position, avstånd, bäring och aktuell kurs"><figcaption>Man över bord visar avstånd och bäring tillbaka till markören.</figcaption></figure>
+    </div>
+  </section>
+
   <section class="prose" style="margin-top:18px">
-    <section class="notice"><h2>Ställ in huvudsidan</h2><p>Under Inställningar väljer du om kurs, historisk graf och enhetspanel ska visas på huvudsidan. Om grafen döljs visas i stället en grafknapp längst upp som öppnar den separata historiksidan.</p></section>
-    <section class="notice"><h2>Integritet som standard</h2><p>Helm Aware kräver inget konto, visar inga annonser och använder ingen analys eller spårning. Plats-, kurs-, resa- och hastighetsdata skickas inte till någon server.</p></section>
-    <section class="warning"><h2>Säkerhetsinformation</h2><p>Helm Aware är ett informationshjälpmedel och inte ett certifierat navigationsinstrument. Använd inte appen för nödsituationer, kollisionsundvikande eller autonom styrning.</p></section>
+    <section class="notice"><h2>Säkerhetsstatus på huvudsidan</h2><p>Kurslarm, ankarlarm och Man över bord visas tillsammans i en säkerhetspanel så att du snabbt kan se vilka funktioner som är aktiva och deras aktuella status.</p></section>
+    <section class="notice"><h2>Ställ in huvudsidan</h2><p>Under Inställningar väljer du om kurs, historisk graf och enhetspanel ska visas på huvudsidan. Om grafen döljs visas en grafknapp längst upp som öppnar den separata historiksidan.</p></section>
+    <section class="notice"><h2>Integritet som standard</h2><p>Helm Aware kräver inget konto, visar inga annonser och använder ingen analys eller spårning. Plats-, fart-, kurs-, resa-, larm-, ankar- och Man över bord-data behandlas lokalt och skickas inte till en server.</p></section>
+    <section class="warning"><h2>Säkerhetsinformation</h2><p>Helm Aware är ett informationshjälpmedel och inte ett certifierat navigations- eller säkerhetsinstrument. Larm och Man över bord-funktionen ersätter inte säker navigering, etablerade nödrutiner, nödtjänster eller annan godkänd säkerhetsutrustning.</p></section>
   </section>
 </main>
 <footer>

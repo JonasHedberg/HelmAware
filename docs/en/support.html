@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4fbfc">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#04142d">
-  <meta name="description" content="Support, settings and frequently asked questions for Helm Aware 1.3.">
+  <meta name="description" content="Support, settings and frequently asked questions for Helm Aware 1.0.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Support – Helm Aware">
-  <meta property="og:description" content="Help with GPS, trip mode, course, history, speed alarm and Live Activity.">
+  <meta property="og:description" content="Help with GPS, trips, course, history, Live Activity, speed and course alarms, anchor alarm and Man Overboard.">
   <meta property="og:image" content="../assets/app-icon-1024.png">
   <meta property="og:image:alt" content="Helm Aware app icon">
   <title>Support – Helm Aware</title>
@@ -22,98 +22,40 @@
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to content</a>
-<header class="site-header">
-  <nav class="nav" aria-label="Main navigation">
-    <a class="brand" href="index.html">
-      <picture class="brand-icon">
-        <source srcset="../assets/favicon-dark-64.png" media="(prefers-color-scheme: dark)">
-        <img src="../assets/favicon-64.png" alt="">
-      </picture>
-      <span>Helm Aware</span>
-    </a>
-    <div class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="support.html" aria-current="page">Support</a>
-      <a class="lang" href="../sv/support.html" hreflang="sv">Svenska</a>
-    </div>
-  </nav>
-</header>
+<header class="site-header"><nav class="nav" aria-label="Main navigation"><a class="brand" href="index.html"><picture class="brand-icon"><source srcset="../assets/favicon-dark-64.png" media="(prefers-color-scheme: dark)"><img src="../assets/favicon-64.png" alt=""></picture><span>Helm Aware</span></a><div class="nav-links"><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="support.html" aria-current="page">Support</a><a class="lang" href="../sv/support.html" hreflang="sv">Svenska</a></div></nav></header>
 <main id="content">
-  <header class="page-head">
-    <p class="eyebrow">Helm Aware 1.3</p>
-    <h1>Support</h1>
-    <p>Help with GPS, trip mode, course, history, cockpit mode, speed alarm and Live Activity.</p>
-  </header>
-
-  <section class="card contact-card">
-    <div>
-      <h2>Contact support</h2>
-      <p>Describe the issue and, where possible, include your iPhone model, iOS version, app version and the settings that were enabled.</p>
-      <p class="contact-address"><a href="https://github.com/JonasHedberg/HelmAware/issues/new">GitHub Issues</a></p>
-    </div>
-    <a class="button primary" href="https://github.com/JonasHedberg/HelmAware/issues/new">Open support issue</a>
-  </section>
-
+  <header class="page-head"><p class="eyebrow">Helm Aware 1.0</p><h1>Support</h1><p>Help with GPS, trips, course, history, Cockpit Mode, Live Activity, alarms and Man Overboard.</p></header>
+  <section class="card contact-card"><div><h2>Contact support</h2><p>Describe the issue and, where possible, include your iPhone model, iOS version, app version and the settings or safety features that were enabled.</p><p class="contact-address"><a href="https://github.com/JonasHedberg/HelmAware/issues/new">GitHub Issues</a></p></div><a class="button primary" href="https://github.com/JonasHedberg/HelmAware/issues/new">Open support issue</a></section>
   <section class="faq" aria-label="Frequently asked questions" style="margin-top:30px">
     <h2>Frequently asked questions</h2>
-
-    <details><summary>Why does the app show 0.0?</summary><div>The app needs location permission and a current GPS measurement. Move outdoors with a clear view of the sky, wait briefly and check the GPS status at the upper right. Speed may be shown as zero or a dash when the measurement is invalid or stale.</div></details>
-
+    <details><summary>Why does the app show 0.0 or a dash?</summary><div>The app needs location permission and a current GPS measurement. Move outdoors with a clear view of the sky, wait briefly and check GPS status. Invalid or stale measurements are not used as current speed.</div></details>
     <details><summary>Why is GPS weak or unavailable?</summary><div>Buildings, roofs, mountains, dense vegetation and indoor environments can reduce reception. Verify that Location Services and Precise Location are enabled for Helm Aware.</div></details>
-
     <details><summary>How do I enable Precise Location?</summary><div>Open <em>Settings → Privacy &amp; Security → Location Services → Helm Aware</em> and enable <em>Precise Location</em>.</div></details>
-
     <details><summary>Which units are supported?</summary><div>Helm Aware supports knots, kilometres per hour (km/h), metres per second (m/s) and miles per hour (mph).</div></details>
-
-    <details><summary>How do I configure the main screen?</summary><div>Open Settings in the app. You can choose whether course, the history graph and the unit panel appear on the main screen. These preferences are stored on the device.</div></details>
-
-    <details><summary>Where is the graph when it is hidden from the main screen?</summary><div>When <em>Show history graph on main screen</em> is disabled, a graph button appears with the controls at the top. Tap it to open the dedicated history page. The button is hidden while the graph is already visible on the main screen.</div></details>
-
-    <details><summary>How does the 60-minute graph work?</summary><div>The graph displays speed measurements from the latest 60 minutes and a line for average speed. The same graph component is used on the main screen and the dedicated history page. History is stored locally on the device so it can be restored after an app restart, is continuously limited to the latest 60 minutes, and can be cleared after confirmation.</div></details>
-
-    <details><summary>How do I start a trip?</summary><div>Wait until the app has a current, usable GPS measurement and tap <em>Start Trip</em>. Active time and calculated distance are shown during the trip. Tap <em>Stop Trip</em> when finished. An active trip can be restored locally after the app restarts.</div></details>
-
-    <details><summary>Why can’t I start a trip?</summary><div>Trip mode requires a current GPS position with sufficient accuracy. Move outdoors, wait for a better GPS status and try again.</div></details>
-
-    <details><summary>How does course over ground work?</summary><div>Course over ground, COG, comes from the iOS location measurement and describes the direction in which the device is actually moving. Course can be hidden in Settings and may be unavailable while stationary, moving very slowly or when the measurement is uncertain.</div></details>
-
+    <details><summary>How do I configure the main screen?</summary><div>Open Settings in the app. You can choose whether course, the history graph and the unit panel appear on the main screen. When the graph is hidden, open it with the chart button at the top.</div></details>
+    <details><summary>How does the 60-minute graph work?</summary><div>The graph displays speed measurements from the latest 60 minutes and a line for average speed. History is stored locally, continuously limited to the latest hour and can be cleared after confirmation.</div></details>
+    <details><summary>How do I start a trip?</summary><div>Wait until the app has a current, usable GPS measurement and tap <em>Start Trip</em>. Active time and calculated distance are shown during the trip. An active trip can be restored locally after an app restart.</div></details>
+    <details><summary>How does course over ground work?</summary><div>Course over ground, COG, describes the direction in which the device is actually moving. It may be unavailable while stationary, moving very slowly or when GPS accuracy is insufficient.</div></details>
     <details><summary>What do Direct, Balanced and Stable mean?</summary><div>They are GPS smoothing levels. <em>Direct</em> responds fastest, <em>Balanced</em> reduces some variation, and <em>Stable</em> produces calmer readings with slightly slower response.</div></details>
-
-    <details><summary>How does the speed alarm work?</summary><div>Enable the alarm and choose a threshold in Settings. When speed crosses the threshold upward, the app can provide sound and haptic feedback while the app is active. A small reset margin prevents repeated alerts while speed fluctuates around the threshold.</div></details>
-
-    <details><summary>Does the app include course, anchor-drag or man-overboard alarms?</summary><div>No. Version 1.3 includes an optional speed alarm. Course is displayed as course over ground, but the app does not include a course warning, anchor watch or man-overboard feature.</div></details>
-
-    <details><summary>How do I open cockpit mode?</summary><div>Use the cockpit button in the app for a clean full-screen display. It works in portrait and landscape and supports day, night and high-contrast themes.</div></details>
-
+    <details><summary>How does the speed alert work?</summary><div>Enable it and choose a threshold in Settings. When speed crosses the threshold upward, the app can provide sound and haptic feedback while the app is active. The alert rearms only after speed falls below a margin, reducing repeated alerts near the threshold.</div></details>
+    <details><summary>How does the course alarm work?</summary><div>In Settings, choose a target course and allowed deviation. You can use the current GPS course as the target. When course over ground moves outside the tolerance, the app can sound and vibrate while it is active.</div></details>
+    <details><summary>How does the anchor alarm work?</summary><div>Choose <em>Drop anchor here</em> to store the current GPS position and set a radius. Safety status shows distance from the anchor. If the position crosses the radius, the app can sound and vibrate while it is active. Clear the anchor when the watch is no longer needed.</div></details>
+    <details><summary>How does Man Overboard work?</summary><div>Use the Man Overboard control to mark the current GPS position. If a fresh position is unavailable, the app waits for the next usable GPS position. The guidance view shows the saved position, distance, bearing back, current course and the bearing to steer. Choose <em>Rescued</em> or clear the marker when the event is over.</div></details>
+    <details><summary>What does the Safety panel show?</summary><div>The main-screen Safety panel shows status for the course alarm, anchor alarm and Man Overboard, including target/tolerance, distance from the anchor or distance from the Man Overboard marker when available.</div></details>
+    <details><summary>Do the alarms work in the background?</summary><div>No for the actual sound and haptic alert. The speed, course and anchor alarms are intended to alert while the app is active. Live Activity may keep GPS speed updated in the background, but it should not be treated as a background alarm.</div></details>
+    <details><summary>How do I open Cockpit Mode?</summary><div>Use the cockpit button for a distraction-reduced full-screen display. It works in portrait and landscape and supports Day, Night and High Contrast appearances.</div></details>
     <details><summary>How do I enable Live Activity?</summary><div>Open Settings in Helm Aware and enable <em>Live Activity</em>. It shows only current speed and the selected unit on the Lock Screen and, on compatible iPhone models, Dynamic Island.</div></details>
-
-    <details><summary>Why is Live Activity not updating?</summary><div>Verify that Live Activities are allowed for the app, that Helm Aware has location permission and that GPS reception is usable. If the app is force-quit, updates may stop until it is opened again. Live Activity can also be ended from the app’s Settings or by iOS.</div></details>
-
-    <details><summary>Does the app measure in the background?</summary><div>Measurement is normally intended for use while the app is active. When Live Activity is enabled, Helm Aware may continue receiving location updates in the background to keep current speed updated on the Lock Screen and Dynamic Island. If a trip is active, active time and accepted distance also continue updating. Background updates end when Live Activity is disabled or ended.</div></details>
-
-    <details><summary>How do I reset maximum or average speed?</summary><div>Tap <em>Reset</em> beside the relevant value and confirm the action. The confirmation prevents accidental resets.</div></details>
-
-    <details><summary>Does the app work on iPad?</summary><div>No. The current version of Helm Aware supports iPhone only.</div></details>
-
-    <details><summary>Does the app show the number of satellites?</summary><div>No. iOS does not expose a public satellite count to apps. GPS status is instead based on measurement accuracy and freshness.</div></details>
+    <details><summary>Why is Live Activity not updating?</summary><div>Verify that Live Activities are allowed for the app, that Helm Aware has location permission and that GPS reception is usable. If the app is force-quit, updates may stop until it is opened again.</div></details>
+    <details><summary>Does the app measure in the background?</summary><div>When Live Activity is enabled, Helm Aware may continue receiving location updates in the background to keep current speed updated. If a trip is active, active time and accepted distance may continue as well. Background updates end when Live Activity is disabled or ended.</div></details>
+    <details><summary>Does the app work on iPad?</summary><div>No. Helm Aware 1.0 supports iPhone with iOS 17 or later.</div></details>
+    <details><summary>Does the app show the number of satellites?</summary><div>No. iOS does not expose a public satellite count to ordinary apps. GPS status is instead based on permission, accuracy and measurement freshness.</div></details>
   </section>
-
   <article class="prose">
-    <section class="warning"><h2>Safe use</h2><p>Helm Aware is an informational aid, not a certified navigation instrument. Do not rely on it for emergencies, collision avoidance or autonomous vessel control. Do not handle the phone when it is unsafe to do so.</p></section>
-    <section><h2>Before contacting us</h2><ul><li>Restart the app.</li><li>Verify that Location Services and Precise Location are enabled.</li><li>Test outdoors with a clear view of the sky.</li><li>Review the app’s display, GPS smoothing, alarm and Live Activity settings.</li><li>Note the app version shown under the information button in the app.</li><li>You may include a screenshot, but remove any information you do not want to share.</li></ul></section>
-    <section><h2>Privacy</h2><p>Helm Aware does not send location, course, trip or speed data off your device. Learn more in the <a href="privacy.html">privacy policy</a>.</p></section>
+    <section class="warning"><h2>Safe use</h2><p>Helm Aware is an informational aid, not a certified navigation or safety instrument. Do not rely on it as your only aid for emergencies, collision risk or anchor watch. The Man Overboard feature does not replace established emergency procedures, emergency services or approved safety equipment.</p></section>
+    <section><h2>Before contacting support</h2><ul><li>Restart the app.</li><li>Verify Location Services and Precise Location.</li><li>Test outdoors with a clear view of the sky.</li><li>Review GPS smoothing, alarm, anchor/MOB status and Live Activity settings.</li><li>Note the app version, iOS version and iPhone model.</li><li>You may include a screenshot, but remove any information you do not want to share.</li></ul></section>
+    <section><h2>Privacy</h2><p>Helm Aware does not send location, speed, course, trip, alarm, anchor or Man Overboard data off your device. Learn more in the <a href="privacy.html">privacy policy</a>.</p></section>
   </article>
 </main>
-<footer>
-  <div class="footer-inner">
-    <div>© 2026 Jonas Hedberg · Helm Aware</div>
-    <div class="footer-links">
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="support.html">Support</a>
-      <a href="https://github.com/JonasHedberg/HelmAware/issues/new">GitHub Issues</a>
-    </div>
-  </div>
-</footer>
+<footer><div class="footer-inner"><div>© 2026 Jonas Hedberg · Helm Aware</div><div class="footer-links"><a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a><a href="https://github.com/JonasHedberg/HelmAware/issues/new">GitHub Issues</a></div></div></footer>
 </body>
 </html>

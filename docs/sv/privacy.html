@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4fbfc">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#04142d">
-  <meta name="description" content="Integritetspolicy för Helm Aware 1.3.">
+  <meta name="description" content="Integritetspolicy för Helm Aware 1.0.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Integritetspolicy – Helm Aware">
-  <meta property="og:description" content="Så behandlar Helm Aware plats-, kurs-, resa- och hastighetsdata lokalt på din iPhone.">
+  <meta property="og:description" content="Så behandlar Helm Aware plats-, fart-, kurs-, resa-, larm-, ankar- och Man över bord-data lokalt på din iPhone.">
   <meta property="og:image" content="../assets/app-icon-1024.png">
   <meta property="og:image:alt" content="Helm Aware-appikonen">
   <title>Integritetspolicy – Helm Aware</title>
@@ -22,68 +22,26 @@
 </head>
 <body>
 <a class="skip-link" href="#content">Hoppa till innehållet</a>
-<header class="site-header">
-  <nav class="nav" aria-label="Huvudnavigering">
-    <a class="brand" href="index.html">
-      <picture class="brand-icon">
-        <source srcset="../assets/favicon-dark-64.png" media="(prefers-color-scheme: dark)">
-        <img src="../assets/favicon-64.png" alt="">
-      </picture>
-      <span>Helm Aware</span>
-    </a>
-    <div class="nav-links">
-      <a href="index.html">Start</a>
-      <a href="privacy.html" aria-current="page">Integritet</a>
-      <a href="support.html">Support</a>
-      <a class="lang" href="../en/privacy.html" hreflang="en">English</a>
-    </div>
-  </nav>
-</header>
+<header class="site-header"><nav class="nav" aria-label="Huvudnavigering"><a class="brand" href="index.html"><picture class="brand-icon"><source srcset="../assets/favicon-dark-64.png" media="(prefers-color-scheme: dark)"><img src="../assets/favicon-64.png" alt=""></picture><span>Helm Aware</span></a><div class="nav-links"><a href="index.html">Start</a><a href="privacy.html" aria-current="page">Integritet</a><a href="support.html">Support</a><a class="lang" href="../en/privacy.html" hreflang="en">English</a></div></nav></header>
 <main id="content">
-  <header class="page-head">
-    <p class="eyebrow">Helm Aware 1.3</p>
-    <h1>Integritetspolicy</h1>
-    <p>Den här policyn beskriver hur Helm Aware använder och lagrar information på din iPhone.</p>
-    <p class="meta">Senast uppdaterad: 6 augusti 2026</p>
-  </header>
-
+  <header class="page-head"><p class="eyebrow">Helm Aware 1.0</p><h1>Integritetspolicy</h1><p>Den här policyn beskriver hur Helm Aware använder och lagrar information på din iPhone.</p><p class="meta">Senast uppdaterad: 22 augusti 2026</p></header>
   <article class="prose">
-    <section class="notice"><h2>Sammanfattning</h2><p>Helm Aware samlar inte in, överför, säljer eller delar personuppgifter. Plats-, kurs-, resa- och hastighetsdata behandlas lokalt på din iPhone. Appen använder inget konto, inga annonser, ingen analys och ingen spårning.</p></section>
-
+    <section class="notice"><h2>Sammanfattning</h2><p>Helm Aware överför, säljer eller delar inte personuppgifter. Plats-, fart-, kurs-, resa-, larm-, ankar- och Man över bord-data behandlas lokalt på din iPhone. Appen använder inget konto, inga annonser, ingen analys och ingen spårning.</p></section>
     <section><h2>1. Ansvarig för appen</h2><p>Helm Aware tillhandahålls av <strong>Jonas Hedberg</strong>. Frågor om integritet kan skickas via <a href="https://github.com/JonasHedberg/HelmAware/issues/new">GitHub Issues</a>.</p></section>
-
-    <section><h2>2. Information som appen använder</h2><p>När du ger platsbehörighet kan iOS lämna följande information till appen:</p><ul><li>exakt eller ungefärlig position, beroende på dina iOS-inställningar,</li><li>GPS-beräknad hastighet över grund,</li><li>kurs över grund,</li><li>horisontell noggrannhet, hastighetsnoggrannhet och kursnoggrannhet,</li><li>tidpunkt för platsmätningen.</li></ul><p>Helm Aware använder uppgifterna för att beräkna och visa aktuell, högsta och genomsnittlig hastighet, GPS-status, kurs, resans distans och aktiva tid, hastighetslarm samt den rullande 60-minutershistoriken.</p></section>
-
-    <section><h2>3. Live Activity</h2><p>Om du aktiverar Live Activity visar iOS endast <strong>aktuell hastighet och vald enhet</strong> på låsskärmen och, på kompatibla iPhone-modeller, Dynamic Island. Koordinater, kurs, resedistans, restid, högsta hastighet, medelhastighet och historik visas inte i Live Activity.</p><p>För att hålla den aktuella hastigheten uppdaterad kan Helm Aware fortsätta ta emot platsuppdateringar i bakgrunden medan Live Activity är aktiv. Om en resa pågår fortsätter även resans aktiva tid och godkända distans att uppdateras lokalt. Funktionen kan stängas av under appens Inställningar. Bakgrundsuppdateringen upphör när Live Activity avslutas eller inaktiveras. Om appen tvångsavslutas kan uppdateringen stanna tills appen öppnas igen.</p><p>Information som visas på låsskärmen kan vara synlig för personer som har fysisk tillgång till din iPhone.</p></section>
-
-    <section><h2>4. Ingen överföring eller spårning</h2><p>Helm Aware har ingen funktion som skickar plats-, kurs-, resa- eller hastighetsdata till utvecklaren eller tredje part. Appen använder inte annonser, analysverktyg, spårning, konto, inloggning, molnsynk eller tredjeparts-SDK:er. Live Activity uppdateras lokalt och använder ingen extern pushserver.</p></section>
-
-    <section><h2>5. Lagring på enheten</h2><p>Följande uppgifter kan sparas i appens privata lokala inställningar:</p><ul><li>vald hastighetsenhet,</li><li>GPS-utjämning,</li><li>hastighetslarmets aktivering och gränsvärde,</li><li>cockpittema,</li><li>valen för att visa kurs, historisk graf och enhetspanel på huvudsidan,</li><li>högsta och genomsnittlig hastighet samt beräkningsunderlag för medelvärdet,</li><li>hastighetshistorik från de senaste 60 minuterna,</li><li>en aktiv resas status, distans och ackumulerade tid så att resan kan återställas efter en omstart.</li></ul><p>Historiken begränsas löpande till de senaste 60 minuterna. Du kan rensa historiken och nollställa högsta eller genomsnittlig hastighet efter bekräftelse. Aktuell position, aktuella koordinater och ett användarkonto sparas inte. Uppgifterna synkroniseras inte till ett konto eller en extern server.</p></section>
-
-    <section><h2>6. Platsbehörighet och dina val</h2><p>Du kan neka, begränsa eller återkalla platsåtkomst när som helst under <em>Inställningar → Integritet och säkerhet → Platstjänster → Helm Aware</em>. Du kan även slå av Exakt plats. Utan användbar platsåtkomst kan appen inte mäta livehastighet, kurs, resa eller uppdatera Live Activity.</p><p>Du styr själv om Live Activity, hastighetslarm, kursvisning, graf och enhetspanel ska vara aktiverade.</p></section>
-
-    <section><h2>7. Ljud och haptik</h2><p>Om hastighetslarmet är aktiverat kan Helm Aware spela upp ett lokalt ljud och ge haptisk återkoppling när den inställda hastighetsgränsen passeras medan appen är aktiv. Ingen larminformation skickas från enheten.</p></section>
-
-    <section><h2>8. Barns integritet</h2><p>Appen begär inget konto och överför inga personuppgifter. Den är inte utformad för att samla in information från barn eller andra användare.</p></section>
-
-    <section><h2>9. Säkerhet</h2><p>Genom att hålla mätdata på enheten minimeras exponeringen. Du ansvarar för enhetens säkerhetskod, iOS-uppdateringar, låsskärmsinställningar och övriga säkerhetsinställningar.</p></section>
-
-    <section><h2>10. Apples tjänster</h2><p>Apple och iOS hanterar systemets platsbehörighet, Live Activities, Dynamic Island, ljud, haptik och enhetens lokala lagring enligt Apples egna villkor och integritetspolicy.</p></section>
-
-    <section><h2>11. Ändringar i policyn</h2><p>Policyn kan uppdateras om appens funktioner eller databehandling förändras. Det senaste uppdateringsdatumet visas högst upp på sidan.</p></section>
-
-    <section><h2>12. Kontakt</h2><p>Integritetsfrågor: <a href="https://github.com/JonasHedberg/HelmAware/issues/new">GitHub Issues</a></p></section>
+    <section><h2>2. Information som appen använder</h2><p>När du ger platsbehörighet kan iOS lämna position, tidpunkt, horisontell noggrannhet, GPS-beräknad hastighet och hastighetsnoggrannhet samt kurs över grund och kursnoggrannhet till appen.</p><p>Helm Aware använder dessa mätvärden lokalt för aktuell, högsta och genomsnittlig fart, GPS-status, kurs, resans distans och tid, 60-minutershistorik, hastighetslarm, kurslarm, ankarlarm samt Man över bord-markör och vägledning tillbaka.</p></section>
+    <section><h2>3. Live Activity och bakgrundsplats</h2><p>Om du uttryckligen aktiverar Live Activity visar iOS endast <strong>aktuell hastighet och vald enhet</strong> på låsskärmen och, på kompatibla iPhone-modeller, Dynamic Island. Koordinater, kurs, resedata, larmstatus, ankarposition och Man över bord-position ingår inte i Live Activity.</p><p>För att hålla den aktuella hastigheten uppdaterad kan Helm Aware fortsätta ta emot platsuppdateringar i bakgrunden medan Live Activity är aktiv. Om en resa pågår kan även aktiv tid och godkänd distans fortsätta att uppdateras lokalt. Bakgrundsuppdateringen upphör när Live Activity avslutas eller inaktiveras.</p><p>Information som visas på låsskärmen kan vara synlig för personer som har fysisk tillgång till din iPhone.</p></section>
+    <section><h2>4. Ingen nätverksöverföring eller spårning</h2><p>Helm Aware innehåller ingen funktion som skickar mät- eller säkerhetsdata till utvecklaren eller tredje part. Appen använder inte annonser, analysverktyg, spårning, konto, inloggning, molnsynk eller tredjeparts-SDK:er. Live Activity uppdateras lokalt och använder ingen extern pushserver.</p></section>
+    <section><h2>5. Lagring på enheten</h2><p>Följande kan sparas i appens privata lokala inställningar:</p><ul><li>vald hastighetsenhet och visningsval för huvudsidan,</li><li>GPS-utjämning och cockpittema,</li><li>hastighetslarmets aktivering och gränsvärde,</li><li>kurslarmets aktivering, målkurs och tolerans,</li><li>ankarlarmets aktivering, lokalt sparade ankarposition och radie,</li><li>Man över bord-markörens lokalt sparade position och tidpunkt,</li><li>högsta och genomsnittlig hastighet samt beräkningsunderlag för medelvärdet,</li><li>hastighetshistorik från de senaste 60 minuterna,</li><li>en aktiv resas status, distans och ackumulerade tid.</li></ul><p>Den löpande GPS-positionen sparas inte som en rutt eller positionshistorik. Koordinater för ett aktivt ankarlarm eller en aktiv Man över bord-markör kan däremot sparas lokalt tills du rensar dem. Uppgifterna synkroniseras inte till ett konto eller en extern server.</p></section>
+    <section><h2>6. Radering och lagringstid</h2><p>60-minutershistoriken begränsas löpande till den senaste timmen. Du kan rensa historiken, nollställa högsta och genomsnittlig hastighet, rensa ankaret och markera Man över bord-händelsen som avslutad eller rensa markören. Om appen raderas tas dess lokala inställningar och mätdata bort av iOS.</p></section>
+    <section><h2>7. Platsbehörighet och dina val</h2><p>Du kan neka, begränsa eller återkalla platsåtkomst när som helst under <em>Inställningar → Integritet och säkerhet → Platstjänster → Helm Aware</em>. Du kan även slå av Exakt plats. Utan användbar platsåtkomst kan appen inte mäta livefart, kurs eller resa och kan inte ge aktuell ankar- eller Man över bord-vägledning.</p><p>Du styr själv om Live Activity, hastighetslarm, kurslarm och ankarlarm ska vara aktiverade och om en Man över bord-position ska sparas.</p></section>
+    <section><h2>8. Larm, ljud och haptik</h2><p>Hastighetslarm, kurslarm och ankarlarm jämför lokala GPS-mätvärden med dina inställningar. När en gräns passeras kan appen spela ett lokalt ljud och ge haptisk återkoppling. Dessa larm utvärderas för ljud/haptik medan appen är aktiv. Ingen larminformation skickas från enheten.</p></section>
+    <section><h2>9. Barns integritet</h2><p>Appen begär inget konto och överför inga personuppgifter. Den är inte utformad för att samla in information från barn eller andra användare.</p></section>
+    <section><h2>10. Säkerhet</h2><p>Genom att hålla mät- och säkerhetsdata på enheten minimeras exponeringen. Du ansvarar för enhetens säkerhetskod, iOS-uppdateringar, låsskärmsinställningar och övriga säkerhetsinställningar.</p></section>
+    <section><h2>11. Apples tjänster</h2><p>Apple och iOS hanterar systemets platsbehörighet, Live Activities, Dynamic Island, ljud, haptik och enhetens lokala lagring enligt Apples egna villkor och integritetspolicy.</p></section>
+    <section><h2>12. Ändringar i policyn</h2><p>Policyn kan uppdateras om appens funktioner eller databehandling förändras. Det senaste uppdateringsdatumet visas högst upp på sidan.</p></section>
+    <section><h2>13. Kontakt</h2><p>Integritetsfrågor: <a href="https://github.com/JonasHedberg/HelmAware/issues/new">GitHub Issues</a></p></section>
   </article>
 </main>
-<footer>
-  <div class="footer-inner">
-    <div>© 2026 Jonas Hedberg · Helm Aware</div>
-    <div class="footer-links">
-      <a href="privacy.html">Integritetspolicy</a>
-      <a href="support.html">Support</a>
-      <a href="https://github.com/JonasHedberg/HelmAware/issues/new">GitHub Issues</a>
-    </div>
-  </div>
-</footer>
+<footer><div class="footer-inner"><div>© 2026 Jonas Hedberg · Helm Aware</div><div class="footer-links"><a href="privacy.html">Integritetspolicy</a><a href="support.html">Support</a><a href="https://github.com/JonasHedberg/HelmAware/issues/new">GitHub Issues</a></div></div></footer>
 </body>
 </html>
